@@ -1,0 +1,10 @@
+DRC Rules Export File for PCB: C:\Users\Aleksei\Desktop\Управление зеркалами\v1_0\Motor_Control_v1_0.PcbDoc
+RuleKind=Clearance|RuleName=Poligon_TOP_GND|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=Poligon_BOT_GND|Scope=Board|Minimum=7.87
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_1|Scope=Board|Minimum=-19.69
+RuleKind=Clearance|RuleName=BOT|Scope=Board|Minimum=7.87
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=7.87
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=Clearance|RuleName=TOP|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=Via|Scope=Board|Minimum=7.87
