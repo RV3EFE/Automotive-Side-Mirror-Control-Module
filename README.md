@@ -1,7 +1,7 @@
 # Automotive Side Mirror Control Module
 
 
-![Project Cover](фото/photo_2021-10-29_10-59-41.jpeg)
+![Automotive Side Mirror Control Module](фото/photo_2021-10-29_10-59-41.jpeg)
 
 
 ## Project Overview
